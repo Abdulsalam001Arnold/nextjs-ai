@@ -11,6 +11,12 @@ export async function POST(req: Request) {
             model: google('gemini-1.5-flash'),
             prompt
         })
+
+        result.usage.then((usgae) => {
+            console.log("inputToken:", usgae.inputTokens)
+            console.log("outputToken:", usgae.outputTokens)
+            console.log("totalToken:", usgae.totalTokens)
+        })
         return result.toUIMessageStreamResponse()
     }catch(err: any){
         console.error(err);
