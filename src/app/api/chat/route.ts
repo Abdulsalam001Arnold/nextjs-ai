@@ -23,8 +23,6 @@ You are a friendly senior software developer.
                   },
             ]
           };
-
-          
         const result = await streamText({
             model: google("gemini-1.5-flash"),
             messages: convertToModelMessages([systemPrompt, ...recentMessages]),
