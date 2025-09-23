@@ -2,8 +2,7 @@
 'use client';
 import { experimental_useObject as useObject } from "@ai-sdk/react";
 import { useState, useEffect, useRef, FormEvent } from "react";
-import { recipeSchema } from "../api/structured-data/schema";
-
+import { recipeSchema } from "@/app/api/structured-data/schema";
 export default function page() {
     
     const [dishName, setDishName] = useState("")

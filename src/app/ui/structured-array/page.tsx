@@ -2,7 +2,7 @@
 
 import { experimental_useObject as useObject } from "@ai-sdk/react";
 import { FormEvent, useEffect, useRef, useState } from "react";
-import { taskSchema } from "../api/structured-array/schema";
+import { taskSchema } from "../../api/structured-array/schema";
 
 export default function Page() {
   const responseRef = useRef<HTMLDivElement>(null);

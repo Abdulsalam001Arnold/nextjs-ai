@@ -4,7 +4,7 @@ import { useChat } from "@ai-sdk/react";
 import { DefaultChatTransport } from "ai";
 import Image from "next/image";
 import Link from "next/link";
-import { title } from "process";
+
 
 export default function page() {
   const [input, setInput] = useState("");
